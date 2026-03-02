@@ -90,4 +90,5 @@ window.addEventListener('keydown', (e) => {
 best = 0;
 reset();
 draw();
-loop = setInterval(step, 100);
+const SPEED_MS = 90;
+loop = setInterval(step, SPEED_MS);
